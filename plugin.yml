@@ -1,0 +1,16 @@
+name: PlasmaCodeAnarchia
+version: 1.0.0
+main: pl.plasmacode.anarchia.PlasmaCodeAnarchia
+api-version: '1.21'
+author: PlasmaCode
+description: Eventowe itemy z anarchii (panel GUI, regiony, rog jednorozca, cudowna latarnia).
+commands:
+  plasmacode-anarchia:
+    description: Panel eventowek i administracja pluginu
+    usage: /plasmacode-anarchia <panel|region|world|setrespawn|zresetujsakwe|spawncreeper|reload>
+    aliases: [pca]
+    permission: plasmacode.anarchiaitems.admin
+permissions:
+  plasmacode.anarchiaitems.admin:
+    description: Dostep do komendy /plasmacode-anarchia
+    default: op

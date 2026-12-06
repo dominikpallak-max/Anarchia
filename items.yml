@@ -1,0 +1,1191 @@
+items:
+  luk_kupidyna:
+    unbreakable: false
+    name: '&4Łuk kupidyna'
+    lore:
+    - ''
+    - '&5&lSpecialny przedmiot!'
+    - '&7Masz szanse, że trafiony przez'
+    - '&7ciebie gracz zostanie &doślepiony&7!'
+    cmd: 1
+    hide: false
+    material: BOW
+    enchants:
+      power: 6
+      flame: 1
+      unbreaking: 3
+      infinity: 1
+    order: 1
+  marchewkowy_miecz:
+    unbreakable: false
+    name: '&6Marchewkowy miecz'
+    lore:
+    - ' &8»&7 Dzięki niemu możesz &bzamrozić&7 przeciwnika'
+    - ' &8»&7 po &cuderzeniu&7 na &asekundę&7!'
+    - ''
+    - ' &8»&7 Przedmiot z &e&nEVENTU WIELKANOCNEGO!'
+    - ' &8»&7 Zdobyty: &f09-04-2023, 08:30:08'
+    cmd: 1
+    hide: true
+    material: GOLDEN_SWORD
+    enchants:
+      unbreaking: 1
+    order: 2
+  lizak:
+    unbreakable: false
+    name: '&d&lLizak'
+    lore:
+    - ' &8» &7Jest to przedmiot zdobyty podczas'
+    - ' &8» &fDnia dziecka 2026&7!'
+    - ''
+    - ' &8» &7Trzymając go w ręce zyskujesz &fsiłę I&7,'
+    - ' &8» &7a Twoja postać &dzmniejsza się &7do'
+    - ' &8» &d0.65x &7swojego normalnego rozmiaru&7!'
+    cmd: 1
+    hide: false
+    material: ALLIUM
+    enchants: {}
+    order: 3
+  wedka_surferka:
+    unbreakable: false
+    name: '&b&lWędka surferka'
+    lore:
+    - ' &8» &7Jest to przedmiot z:'
+    - ' &8» &feventu wakacyjnego (2023)'
+    - ''
+    - ' &8» &7Ta &aniezwykła &7wędka zapewnia ci'
+    - ' &8» &7zdumiewająca zdolność przyciąania się'
+    - ' &8» &7do &bbloków &7i &dgraczy&7. tworząc zupełnie'
+    - ' &8» &7nowe możliwości eksploracji i walki!'
+    cmd: 1
+    hide: true
+    material: FISHING_ROD
+    enchants:
+      unbreaking: 1
+    order: 4
+  totem_ulaskawienia:
+    unbreakable: false
+    name: '&5&lTotem ułaskawienia'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu halloween (2023)'
+    - ''
+    - ' &8»&7 Trzymając go po śmierci &dnie'
+    - ' &8»&7 &dstracisz&7 swoich przedmiotów!'
+    cmd: 1
+    hide: false
+    material: TOTEM_OF_UNDYING
+    enchants: {}
+    order: 5
+  krew_wampira:
+    unbreakable: false
+    name: '&c&lKrew wampira'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu halloween (2023)'
+    - ''
+    - ' &8»&7 Po kliknięciu uleczy cię'
+    - ' &8»&7 do &cpełnego HP&7!'
+    cmd: 1
+    hide: false
+    material: BEETROOT_SOUP
+    enchants: {}
+    order: 6
+  kosa:
+    unbreakable: false
+    name: '&8&lKosa'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu halloween (2023)'
+    - ''
+    - ' &8»&7 Twoje uderzenie może &fco minute'
+    - ' &8»&7 przestraszyć przeciwnika nadając'
+    - ' &8»&7 mu efekty utrudniające widoczność'
+    cmd: 1
+    hide: false
+    material: NETHERITE_HOE
+    enchants: {}
+    order: 7
+  siekiera_grincha:
+    unbreakable: false
+    name: '&2Siekiera Grincha'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu świątecznego (2023)'
+    - ''
+    - ' &8»&7 Po &auderzeniu&7 strzela &fpiorun'
+    - ' &8»&7 w przeciwnika zabierając mu &c30%'
+    - ' &8»&7 jego życia! '
+    cmd: 1
+    hide: true
+    material: GOLDEN_AXE
+    enchants:
+      unbreaking: 1
+    order: 8
+  sniezka:
+    unbreakable: false
+    name: '&fŚnieżka'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &fwydarzenia świątecznego (2023)'
+    - ''
+    - ' &8»&7 Po trafieniu &ezamieniasz się'
+    - ' &8»&7 z przeciwnikiem miejscem!'
+    cmd: 1
+    hide: true
+    material: SNOWBALL
+    enchants:
+      unbreaking: 1
+    order: 9
+  rozga:
+    unbreakable: false
+    name: '&8Rózga'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu świątecznego (2023)'
+    - ''
+    - ' &8»&7 &cOdrzuca&7 z potężną siłą'
+    - ' &8»&7 niegrzecznych graczy!'
+    cmd: 0
+    hide: true
+    material: STICK
+    enchants:
+      knockback: 4
+    order: 10
+  korona_anarchii:
+    unbreakable: true
+    name: '&6Korona ANARCHII'
+    lore:
+    - ' &8»&e Ten przedmiot jest wyjątkowy!'
+    - ' &8»&7 Na serwerze znajduje się tylko jedna'
+    - ' &8»&7 taka korona! Która nigdy nie zostaje'
+    - ' &8»&7 zniszczona.'
+    - ''
+    - ' &8»&e Zalety przedmiotu:'
+    - '  &fStałe efekty:'
+    - '   &8-&7 Szybkości II'
+    - '   &8-&7 Odporności na ognień I'
+    - '   &8-&7 Siła II'
+    - '   &8-&7 Odporność III'
+    - '   &8-&7 Szczęście I'
+    cmd: 1
+    hide: false
+    material: GOLDEN_HELMET
+    enchants:
+      aqua_affinity: 1
+      protection: 4
+      respiration: 3
+    order: 11
+  kupa_anarchii:
+    unbreakable: false
+    name: '&8&lKupa ANARCHII'
+    lore:
+    - '&7Nic nie daje ale stwórzył ja'
+    - '&7pan &fdexsi66'
+    - ''
+    - '&cTen przedmiot nie nadaje &4SIŁKI II'
+    - '&6Ostateczna &6&l&nOFERTA&6!!'
+    cmd: 1
+    hide: false
+    material: BROWN_DYE
+    enchants: {}
+    order: 12
+  smoczy_miecz:
+    unbreakable: false
+    name: '&d&lSmoczy miecz'
+    lore:
+    - '&7Posiada on możliwość strzelania'
+    - '&dperłami kresu&7!'
+    - '&cDodatkowe obrażenia 0%'
+    cmd: 1
+    hide: false
+    material: NETHERITE_SWORD
+    enchants:
+      sharpness: 6
+      fire_aspect: 2
+    order: 13
+  roza_kupidyna:
+    unbreakable: false
+    name: '&c&lRóża kupidyna'
+    lore:
+    - ' &8»&7 Przedmiot zdobyty w &fwalentynki w 2024 roku&7!'
+    - ' &8»&7 Trzymaj go w ręce aby otrzymać:'
+    - '  &8-&f Efekt odporności 1'
+    - '  &8-&f Efekt regeneracji 1'
+    cmd: 1
+    hide: false
+    material: POPPY
+    enchants: {}
+    order: 14
+  kroliczy_miecz:
+    unbreakable: false
+    name: '&3&lKróliczy miecz'
+    lore:
+    - '&cDodatkowe obrażenia 0%'
+    - ''
+    - ' &8»&7 Jest to przedmiot z &fwydarzenia'
+    - ' &8»&7 &fwielkanocnego&7 z &f2024 roku'
+    - ''
+    - ' &8»&7 Po uderzeniu przeciwnika blokuje'
+    - ' &8»&7 możliwość skakania na &f4 sekundy&7!'
+    cmd: 2
+    hide: true
+    material: NETHERITE_SWORD
+    enchants:
+      sharpness: 6
+      fire_aspect: 2
+    order: 15
+  marchewkowa_kusza:
+    unbreakable: false
+    name: '&6&lMarchewkowa kusza'
+    lore:
+    - ' &8»&7 Jest to przedmiot z &fwielkanocnego'
+    - ' &8»&f wydarzenia &7z &e2024 roku&7!'
+    - ''
+    - ' &8»&7 ta &aniezwykła&7 kusza zapewnia ci'
+    - ' &8»&7 zdumiewającą zdolność przyciągania'
+    - ' &8»&7 do siebie &egraczy&7, tworząc zupełnie'
+    - ' &8»&7 nowe możliwości eksploracji i walki!'
+    cmd: 1
+    hide: true
+    material: CROSSBOW
+    enchants:
+      unbreaking: 1
+    order: 16
+  lewe_jajko:
+    unbreakable: false
+    name: '&eLewe jajko'
+    lore:
+    - ' &8»&7 Jest to przedmiot z &fwydarzenia'
+    - ' &8»&7 &fwielkanocnego &7z&f 2024 roku'
+    - ''
+    - ' &8»&7 Dzięki niemu możesz wyrzucić'
+    - ' &8»&7 przeciwnika w powietrze!'
+    cmd: 1
+    hide: true
+    material: EGG
+    enchants:
+      unbreaking: 1
+    order: 17
+  sakiewka_dropu:
+    unbreakable: false
+    name: '&a&lSakiewka dropu'
+    lore:
+    - ' &8»&7 Posiadając ten przedmiot w'
+    - ' &8»&7 ekwipunku po &czabiciu&7 dowolnego'
+    - ' &8» &fgracza&7 jego przedmioty trafiają'
+    - ' &8»&7 do twojej &asakiewki&7!'
+    - ''
+    - ' &8»&e Kliknij PRAWYM, aby otworzyć sakiewkę!'
+    cmd: 1
+    hide: false
+    material: RABBIT_FOOT
+    enchants: {}
+    order: 18
+  piekielna_tarcza:
+    unbreakable: false
+    name: '&6Piekielna tarcza'
+    lore:
+    - ' &8»&7 Posiada &f25% szansy&7 na odbicie'
+    - ' &8» &cataku&7 wroga!'
+    cmd: 0
+    hide: false
+    material: SHIELD
+    enchants: {}
+    order: 19
+  wedka_nielota:
+    unbreakable: false
+    name: '&5&lWędka nielota'
+    lore:
+    - ' &8»&7 Wędka nielota była do zdobycia'
+    - ' &8»&7 &7w &f2025 roku &7podczas &adnia dziecka'
+    - ''
+    - ' &8»&7 Po złapaniu gracza na haczyk'
+    - ' &8»&7 nie może on odlecieć &delytrą!'
+    cmd: 2
+    hide: false
+    material: FISHING_ROD
+    enchants: {}
+    order: 20
+  kostka_rubika:
+    unbreakable: false
+    name: '&e&lKostka rubika'
+    lore:
+    - ' &8»&7 Kostka rubika była do zdobycia'
+    - ' &8»&7 w &f2024 roku &7podczas &adnia dziecka'
+    - ''
+    - ' &8»&7 Uderz gracza, aby jego ekwipunek'
+    - ' &8»&7 został &fprzemieszany!'
+    cmd: 0
+    hide: false
+    material: PLAYER_HEAD
+    enchants: {}
+    texture: ewogICJ0aW1lc3RhbXAiIDogMTc0MDY4NzE4MDE0MSwKICAicHJvZmlsZUlkIiA6ICI1MzgyNzM1OGIzOTc0ZmJiOTg0OTY5MWM5Yzg3NTA1YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJPdmVyQmlnYm95MTIzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U1ZmEyNGFkODgyM2M4MGY3Y2FhODUzMTE3ODdjMWVhNjMyNWI5YTNlMTIzZDExNmVmNjA4MzJmNjJkMjcxNzgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+    order: 21
+  parawan:
+    unbreakable: false
+    name: '&e&lParawan'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty z'
+    - ' &8»&7 &fwydarzenia wakacyjnego (2024)'
+    - ''
+    - ' &8»&7 Po użyciu tego przedmiotu odrzuca'
+    - ' &8»&7 wszystkich przeciwników w okolicy!'
+    cmd: 1
+    hide: false
+    material: FEATHER
+    enchants: {}
+    order: 22
+  rozgotowana_kukurydza:
+    unbreakable: false
+    name: '&a&lRozgotowana kukurydza'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty z'
+    - ' &8»&7 &fwydarzenia wakacyjnego (2024)'
+    - ''
+    - ' &8»&7 Wystrzeliwywuje magiczny pocisk,'
+    - ' &8»&7 który niszczy zbroje oraz zadaje'
+    - ' &8»&7 obrażenia w miejscu wybuchu.'
+    cmd: 1
+    hide: false
+    material: BLAZE_ROD
+    enchants: {}
+    order: 23
+  excalibur:
+    unbreakable: false
+    name: '&e&lExcalibur'
+    lore:
+    - '&cDodatkowe obrażenia 0%'
+    - ''
+    - ' &8»&7 Jest to przedmiot zdobyty z'
+    - ' &8»&7 &fwydarzenia wakacyjnego (2024)'
+    - ''
+    - ' &8» &7Aktualnie zabójstw: &f0'
+    - ' &8»&r  &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &f&m &r &e0%'
+    - ''
+    - ' &8»&7 Zapełnienie paska zapewnia'
+    - ' &8»&7 ci &f12 punktów obrażeń&7, co'
+    - ' &8»&7 jest równoznaczne z &eostrością 7&7!'
+    - ''
+    - ' &8»&7 Obrażenia od ataku: &f11.5'
+    cmd: 5
+    hide: true
+    material: NETHERITE_SWORD
+    enchants:
+      sharpness: 6
+      fire_aspect: 2
+    order: 24
+  bombarda_maxima:
+    unbreakable: false
+    name: '&5&lBombarda maxima'
+    lore:
+    - ' &8» &7Po wystrzeleniu wybucha w okolicy'
+    - ' &8» &7i niszczy każdy możliwy blok oprócz'
+    - ' &8» &fskały macierzystej&7!'
+    cmd: 1
+    hide: false
+    material: FIRE_CHARGE
+    enchants: {}
+    order: 25
+  zatruty_olowek:
+    unbreakable: false
+    name: '&a&lZatruty ołówek'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty z'
+    - ' &8»&7 &fwydarzenia szkolnego (2024)'
+    - ''
+    - ' &8»&7 Po uderzeniu przeciwnika'
+    - ' &8»&7 otrzymuje on &ctrujący efekt&7!'
+    cmd: 14
+    hide: false
+    material: LIME_CANDLE
+    enchants: {}
+    order: 26
+  splesniala_kanapka:
+    unbreakable: false
+    name: '&2&lSpleśniała kanapka'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty z'
+    - ' &8»&7 &fwydarzenia szkolnego (2024)'
+    - ''
+    - ' &8»&7 Po uderzeniu przeciwnika'
+    - ' &8»&7 zarazisz go &achorobą&7!'
+    cmd: 53
+    hide: false
+    material: POISONOUS_POTATO
+    enchants: {}
+    order: 27
+  wampirze_jablko:
+    unbreakable: false
+    name: '&c&lWampirze jabłko'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu halloween (2024)'
+    - ''
+    - ' &8»&7 Po zjedzeniu otrzymujesz'
+    - ' &8»&7 na krótki czas efekt &csiły II&7!'
+    cmd: 5324
+    hide: false
+    material: ENCHANTED_GOLDEN_APPLE
+    enchants: {}
+    order: 28
+  arcus_magnus:
+    unbreakable: false
+    name: '&a&lArcus Magnus'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&7 &feventu halloween (2024)'
+    - ''
+    - ' &8»&7 Łuk, który pozwala na'
+    - ' &8»&7 &eniszczycielskie&7 combo!'
+    - ' &8»&7 Po trafieniu przeciwnika'
+    - ' &8»&7 zadajesz mu &cogromne obrażenia&7, które'
+    - ' &8»&7 zwiększają się z każdym trafieniem!'
+    cmd: 5324
+    hide: false
+    material: BOW
+    enchants: {}
+    order: 29
+  piernik:
+    unbreakable: false
+    name: '&6&lPiernik'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&f eventu świątecznego (2024)'
+    - ''
+    - ' &8»&7 Po zjedzeniu &epiernika &7otrzymujesz'
+    - ' &8»&7 efekt &aszybkości kopania 10&7!'
+    cmd: 346521
+    hide: true
+    material: COOKIE
+    enchants:
+      unbreaking: 1
+    order: 30
+  gorace_mleko:
+    unbreakable: false
+    name: '&9&lGorące Mleko'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&f eventu świątecznego (2024)'
+    - ''
+    - ' &8»&7 Po wypiciu usuwa wszystkie'
+    - ' &8»&c negatywne efekty&7! Również posiada'
+    - ' &8»&7 mechanike stakowania'
+    cmd: 43634712
+    hide: true
+    material: BOWL
+    enchants:
+      unbreaking: 1
+    order: 31
+  lopata_grincha:
+    unbreakable: false
+    name: '&a&lŁopata Grincha'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&f eventu świątecznego (2024)'
+    - ''
+    - ' &8»&7 Po &auderzeniu&7 przeciwnika'
+    - ' &8»&7 zostaje on &cogłuszony&7 przez co'
+    - ' &8»&7 rotacja zostaje wylosowana!'
+    cmd: 4572321
+    hide: true
+    material: DIAMOND_SHOVEL
+    enchants:
+      unbreaking: 1
+    order: 32
+  dynamit:
+    unbreakable: false
+    name: '&4&lDynamit'
+    lore:
+    - ' &8»&7 Ten przedmiot umożliwi tobie zniszczenie'
+    - ' &8»&7 skały maciarzystej! Wystarczy kliknąć'
+    - ' &8»&7 tylko &cprawym &7przycisk!'
+    cmd: 523
+    hide: false
+    material: RED_CANDLE
+    enchants: {}
+    order: 33
+  boski_topor:
+    unbreakable: false
+    name: '&b&lBoski topór'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&f specjalnego wydarzenia (2025)'
+    - ''
+    - ' &8»&7 Po &fkliknięciu &7prawym przyciskiem'
+    - ' &8»&7 aktywujesz &epotężna fale uderzeniową'
+    - ' &8»&7 która zapewnia Tobie &cnieśmiertelność&7!'
+    cmd: 3462234
+    hide: true
+    material: IRON_AXE
+    enchants:
+      unbreaking: 1
+    order: 34
+  zlamane_serce:
+    unbreakable: false
+    name: '&5&lZłamane serce'
+    lore:
+    - ' &8»&7 Jest to przedmiot z:'
+    - ' &8»&f event walentynkowego (2025)'
+    - ''
+    - ' &8»&7 Uderz nim przeciwnika, aby'
+    - ' &8»&7 złamać jego &dserduszko&7!'
+    cmd: 56463534
+    hide: true
+    material: PURPLE_DYE
+    enchants:
+      unbreaking: 1
+    order: 35
+  jajko_creepera:
+    unbreakable: false
+    name: '&a&lJajko zmutowanego creepera'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty podczas'
+    - ' &8»&f specialnego wydarzenia marcowego 2025&7!'
+    - ''
+    - ' &8»&7 Prawym kliknięciem w jajko przywołujesz'
+    - ' &8»&f potężnego &7creepera, który po &cwybuchu'
+    - ' &8»&7 zadaje &eogromne &7obrażenia.'
+    cmd: 1
+    hide: true
+    material: CREEPER_SPAWN_EGG
+    enchants:
+      unbreaking: 1
+    order: 36
+  wzmocniona_elytra:
+    unbreakable: false
+    name: '&5&lWzmocniona elytra'
+    lore:
+    - ' &8» &7Jest to przedmiot zdobyty podczas'
+    - ' &8» &fWielkanocnego Wydarzenia 2025&7!'
+    - ''
+    - ' &8» &7Po naładowaniu elytry do &f100%&7, zyskujesz'
+    - ' &8» &cpotężną moc&7, która przy uderzeniu w ziemię'
+    - ' &8» &7uwolni się, oddziałując na pobliskich graczy!'
+    cmd: 1
+    hide: true
+    material: ELYTRA
+    enchants:
+      efficiency: 1
+    order: 37
+  turbo_trap:
+    unbreakable: false
+    name: '&a&lTurbo-Trap'
+    lore:
+    - ' &8» &7Jest to przedmiot zdobyty podczas'
+    - ' &8» &fWielkanocnego Wydarzenia 2025&7!'
+    - ''
+    - ' &8» &7Podczas wystrzelenia Trubotrapa'
+    - ' &8» &fbudujesz prostą pułapkę &7w miejscu eksplozji!'
+    cmd: 50
+    hide: true
+    material: EGG
+    enchants:
+      efficiency: 1
+    order: 38
+  blok_widmo:
+    unbreakable: false
+    name: '&c&lBlok widmo'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty podczas'
+    - ' &8»&f Dnia Dziecka 2025&7!'
+    - ''
+    - ' &8»&7 Po postawieniu na ziemi,'
+    - ' &8»&7 uwolnia &eenergię&7, która obniża'
+    - ' &8»&f maksymalny limit &7serc pobliskim'
+    - ' &8»&7 graczom na określony czas..'
+    cmd: 1
+    hide: true
+    material: STRUCTURE_BLOCK
+    enchants:
+      efficiency: 1
+    order: 39
+  balonik_z_helem:
+    unbreakable: false
+    name: '&3&lBalonik z helem'
+    lore:
+    - ' &8» &7Jest to przedmiot zdobyty podczas'
+    - ' &8» &fDnia Dziecka 2025&7!'
+    - ''
+    - ' &8» &7Po aktywacji unosi się, niszcząc'
+    - ' &8» &7wszystkie bloki znajdujące się nad nim.'
+    cmd: 811
+    hide: true
+    material: PAPER
+    enchants:
+      efficiency: 1
+    order: 40
+  wyrzutnia_hydro_klatki:
+    unbreakable: false
+    name: '&3&lWyrzutnia Hydro Klatki'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty podczas'
+    - ' &8»&f wydarzenia wakacyjnego 2025&7!'
+    - ''
+    - ' &8»&7 Po użyciu wystrzeliwuje pocisk, który'
+    - ' &8»&7 tworzy &3wodną klatkę &7uwięziającą'
+    - ' &8»&7 przeciwników w miejscu!'
+    cmd: 2
+    hide: true
+    material: BLAZE_ROD
+    enchants:
+      efficiency: 1
+    order: 41
+  rozdzka_iluzjonisty:
+    unbreakable: false
+    name: '&5&lRóżdzka iluzjonisty'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty podczas'
+    - ' &8»&f wydarzenia cyrkowego 2025&7!'
+    - ''
+    - ' &8»&7 Po użyciu &dznikasz &7na &e5s &7i tworzysz'
+    - ' &8»&d klona&7, który biegnie do przodu'
+    - ' &8»&7 i skacze. Uderzenie w ciebie'
+    - ' &8»&c usuwa &7niewidzialność.'
+    cmd: 1
+    hide: true
+    material: GOLDEN_HOE
+    enchants:
+      efficiency: 1
+    order: 42
+  wata_cukrowa:
+    unbreakable: false
+    name: '&b&lWata cukrowa'
+    lore:
+    - ' &8»&7 Jest to przedmiot zdobyty podczas'
+    - ' &8»&f wydarzenia cyrkowego 2025&7!'
+    - ''
+    - ' &8»&7 Po użyciu rozpoczyna &dnaprawę &7jednego'
+    - ' &8»&7 z elementów twojej zbroi do &apełnej twrałości&7.'
+    cmd: 1
+    hide: true
+    material: PINK_DYE
+    enchants:
+      efficiency: 1
+    order: 43
+  olaf:
+    unbreakable: false
+    name: '&b&lOlaf'
+    lore:
+    - ' &8» &7Przedmiot z &fświatecznego wydarzenia 2025&7!'
+    - ''
+    - ' &8» &7Po trafieniu przeciwnika przywoła'
+    - ' &8» &bbałwana Olafa&7, który &czasłoni mu widok&7!'
+    cmd: 3
+    hide: true
+    material: EGG
+    enchants:
+      efficiency: 1
+    order: 44
+  piekielny_miecz:
+    unbreakable: false
+    name: '&c&lPiekielny miecz'
+    lore:
+    - '&cDodatkowe obrażenia 0%'
+    - ''
+    - ' &8» &7Po uderzeniu przeciwnika podpalasz'
+    - ' &8» &7go &cpiekielnym ogniem&7, który'
+    - ' &8» &7ignoruje &fodporność na ogień&7!'
+    cmd: 666
+    hide: true
+    material: NETHERITE_SWORD
+    enchants:
+      sharpness: 6
+      fire_aspect: 2
+      unbreaking: 5
+    order: 46
+  super_marchewka:
+    unbreakable: true
+    name: '&6&lSuper Nieskończona Marchewka'
+    lore:
+    - ' &8» &7Jest to przedmiot zdobyty podczas'
+    - ' &8» &fwielkanocnego wydarzenia 2026&7!'
+    - ''
+    - ' &8» &7Po użyciu &fpowiększa cię do &6ogromnej wielkości&7,'
+    - ' &8» &7nakłada &cSpowolnienie II &7i &aOdporność III'
+    - ' &8» &7oraz &czwiększa &dobrażenia krytyczne&7!'
+    cmd: 2026
+    hide: true
+    material: GOLDEN_CARROT
+    enchants:
+      unbreaking: 1
+    order: 47
+  anarchiczna_klata:
+    unbreakable: false
+    name: '&4Anarchiczna klata'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_CHESTPLATE
+    enchants:
+      protection: 5
+      unbreaking: 5
+    order: 48
+  anarchiczna_klata_2:
+    unbreakable: false
+    name: '&4Anarchiczna klata II'
+    lore: []
+    cmd: 1
+    hide: true
+    material: NETHERITE_CHESTPLATE
+    enchants:
+      protection: 6
+      unbreaking: 6
+    order: 49
+  anarchiczny_helm:
+    unbreakable: false
+    name: '&4Anarchiczny hełm'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_HELMET
+    enchants:
+      protection: 5
+      unbreaking: 5
+    order: 50
+  anarchiczny_helm_2:
+    unbreakable: false
+    name: '&4Anarchiczny hełm II'
+    lore: []
+    cmd: 1
+    hide: true
+    material: NETHERITE_HELMET
+    enchants:
+      protection: 6
+      unbreaking: 6
+    order: 51
+  anarchiczne_spodnie:
+    unbreakable: false
+    name: '&4Anarchiczne spodnie'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_LEGGINGS
+    enchants:
+      protection: 5
+      unbreaking: 5
+    order: 52
+  anarchiczne_spodnie_2:
+    unbreakable: false
+    name: '&4Anarchiczne spodnie II'
+    lore: []
+    cmd: 1
+    hide: true
+    material: NETHERITE_LEGGINGS
+    enchants:
+      protection: 6
+      unbreaking: 6
+    order: 53
+  anarchiczne_buty:
+    unbreakable: false
+    name: '&4Anarchiczne buty'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_BOOTS
+    enchants:
+      protection: 5
+      unbreaking: 5
+    order: 54
+  anarchiczne_buty_2:
+    unbreakable: false
+    name: '&4Anarchiczne buty II'
+    lore: []
+    cmd: 1
+    hide: true
+    material: NETHERITE_BOOTS
+    enchants:
+      protection: 6
+      unbreaking: 6
+    order: 55
+  anarchiczny_kilof:
+    unbreakable: false
+    name: '&4Anarchiczny kilof'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_PICKAXE
+    enchants:
+      efficiency: 10
+      fortune: 5
+      unbreaking: 5
+    order: 56
+  anarchiczny_luk:
+    unbreakable: false
+    name: '&4Anarchiczny łuk'
+    lore: []
+    cmd: 0
+    hide: true
+    material: BOW
+    enchants:
+      flame: 1
+      power: 6
+      punch: 3
+      unbreaking: 5
+    order: 57
+  anarchiczny_miecz:
+    unbreakable: false
+    name: '&4Anarchiczny miecz'
+    lore: []
+    cmd: 0
+    hide: true
+    material: NETHERITE_SWORD
+    enchants:
+      sharpness: 6
+      fire_aspect: 2
+    order: 58
+  anarchiczny_trojzab:
+    unbreakable: false
+    name: '&4Anarchiczny trójząb'
+    lore:
+    - '&fCzas przeładowania 10s'
+    - '&r'
+    - '&7Ten &ctrójząb &7posiada szybsze'
+    - '&7przeładowanie niż klasyczny!'
+    cmd: 1
+    hide: true
+    material: TRIDENT
+    enchants:
+      riptide: 4
+      channeling: 1
+      impaling: 5
+      loyalty: 4
+      unbreaking: 4
+    order: 59
+  anty_cobweb:
+    unbreakable: false
+    name: '&dAnty cobweb'
+    lore:
+    - '&7'
+    - '&f Usuwa pajęczyny &e3 kratki &fod postaci.'
+    - '&7'
+    cmd: 0
+    hide: true
+    material: FIREWORK_STAR
+    enchants:
+      unbreaking: 1
+    order: 60
+  hydro_trojzab:
+    unbreakable: false
+    name: '&3&lHydro Trójząb'
+    lore:
+    - '&8 » &7Jest to przedmiot zdobyty podczas'
+    - '&8 » &feventu wakacyjnego 2025&7!'
+    - '&7'
+    - '&8 » &7Po rzuceniu trójzębem w miejsce'
+    - '&8 » &7uderzenia &buderza piorun&7, który'
+    - '&8 » &7zadaje obrażenia i odpycha'
+    - '&8 » &7pobliskich przeciwników!'
+    - '&7'
+    - '&8 » &7Klikając &fSHIFT &7mozesz się'
+    - '&8 » &7wystrzelić w dowolnym miejscu!'
+    cmd: 6000
+    hide: true
+    material: BOW
+    enchants:
+      infinity: 1
+      unbreaking: 3
+    order: 61
+  mace:
+    unbreakable: false
+    name: '&5&lMace'
+    lore:
+    - '&8 » &7Zadaje obrażenia tylko w &dendzie&7.'
+    cmd: 0
+    hide: false
+    material: MACE
+    enchants: {}
+    order: 62
+  magiczny_cukierek:
+    unbreakable: false
+    name: '&d&lMagiczny Cukierek'
+    lore:
+    - '&8 » &7Magiczny cukierek z &dCukierkowego Wymiaru'
+    - '&8 » &7zdobyty podczas &fDnia Dziecka 2026&7!'
+    - '&7'
+    - '&8 » &7Kliknij &bprawym&7, aby &fzjeść &7cukierka'
+    - '&8 » &7i otrzymać &aSzybkość V &7na &f5 sekund&7.'
+    cmd: 1
+    hide: true
+    material: PINK_DYE
+    enchants:
+      unbreaking: 1
+    order: 63
+  nieskonczona_fajerwerka:
+    unbreakable: false
+    name: '&bNieskończona fajerwerka &3★∞'
+    lore: []
+    cmd: 1
+    hide: true
+    material: FIREWORK_ROCKET
+    enchants:
+      unbreaking: 1
+    order: 64
+  plecak_drakuli:
+    unbreakable: false
+    name: '&c&lPlecak Drakuli'
+    lore:
+    - '&8 » &7Przedmiot z &fwydarzenia halloween 2025&7!'
+    - '&7'
+    - '&8 » &7&7Otwiera przenośny &dplecak &7na &e5 slotów&7.'
+    - '&8 » &7Zawartość zapisywana jest w &dtym egzemplarzu&7.'
+    - '&8 » &7Edytowanie zawartości podczas &cwalki &7jest zablokowane.'
+    - '&8 » &7Przedmiot &anie traci się po śmierci&7.'
+    cmd: 1
+    hide: false
+    material: RED_BUNDLE
+    enchants: {}
+    order: 65
+  sniezynka:
+    unbreakable: false
+    name: '&bŚnieżynka'
+    lore:
+    - '&8 » &7Przedmiot z &fwydarzenia mikołajkowego 2025&7!'
+    - '&7'
+    - '&8 » &7Rzuć w gracza, aby go &bzamrozić &7na krótką chwilę.'
+    - '&8 » &7Możesz ją &fzdobyć &7poprzez &ezabijanie bałwanków'
+    - '&8 » &7albo &ekopiąc bloki&7.'
+    - '&7'
+    - '&8 » &4⚠ &cPo zakończeniu wydarzenia przedmiot'
+    - '&8 » &ctraci swoje specjalne możliwości!'
+    cmd: 1
+    hide: true
+    material: SNOWBALL
+    enchants:
+      unbreaking: 1
+    order: 66
+  turbo_domek:
+    unbreakable: false
+    name: '&a&lTurbo-Domek'
+    lore:
+    - '&8 » &7Jest to przedmiot zdobyty podczas'
+    - '&8 » &fWielkanocnego Wydarzenia 2025&7!'
+    - '&r'
+    - '&8 » &7Podczas wystrzelenia turbo-domek&7'
+    - '&8 » &fbudujesz prostą pułapkę&7 w miejscu ekspozji!'
+    cmd: 51
+    hide: true
+    material: EGG
+    enchants:
+      unbreaking: 1
+    order: 67
+  wedka_guardiania:
+    unbreakable: false
+    name: '&3&lWędka Guardiania'
+    lore:
+    - '&8 » &7Jest to przedmiot zdobyty podczas'
+    - '&8 » &fWydarzenia Wakacyjnego 2026&7!'
+    - '&7'
+    - '&8 » &7Zarzuć wędkę, aby wystawić &3Strażnika Głębin&7,'
+    - '&8 » &7który w promieniu &b6 kratek &7nakłada na wrogów'
+    - '&8 » &fzmęczenie kopania I&7.'
+    - '&7'
+    - '&8 » &7Strażnik trzyma się żyłki, więc musisz cały czas'
+    - '&8 » &7trzymać wędkę w ręce, inaczej efekt znika'
+    - '&8 » &7Da się go zabić, ale efekt trwa jeszcze &f3 sekundy&7.'
+    - '&7'
+    - '&8 » &7Na ciebie efekt nie działa!'
+    cmd: 20266
+    hide: true
+    material: FISHING_ROD
+    enchants:
+      unbreaking: 3
+    order: 68
+  zatruty_trunek:
+    unbreakable: false
+    name: '&2&lZatruty trunek'
+    lore:
+    - '&8 » &7Jest to przedmiot zdobyty podczas'
+    - '&8 » &fwydarzenia pirackiego 2026&7!'
+    - ''
+    - '&8 » &7Po rzuceniu na ziemię, uwalnia &emgiełkę&7, która'
+    - '&8 » &7nakłada &atruciznę &7i &fspowolnienie'
+    - '&8 » &7na pobliskich graczy przez &ckilkadziesiąt &7sekund.'
+    cmd: 4325325
+    hide: true
+    material: HONEY_BOTTLE
+    enchants:
+      unbreaking: 1
+    order: 69
+
+# ===================== ROG JEDNOROZCA =====================
+# === Konfiguracja przedmiotu 'Róg jednorożca' ===
+# Opis: Plik konfiguracyjny określa właściwości przedmiotu eventowego 'Róg jednorożca'.
+
+rogjednorozca:
+  material: GOAT_HORN
+  name: "&d&lRóg jednorożca"
+  customModelData: 1
+  glow: true
+  lore:
+    - "&8 » &7Jest to przedmiot z:"
+    - "&8 » &feventu walentynkowego (2026)"
+    - "&7"
+    - "&8 » &7Po użyciu przywołujesz &djednorożca&7,"
+    - "&8 » &7którym możesz jeździć! Niszczy bloki"
+    - "&8 » &7na swojej drodze i &cogłusza graczy&7,"
+    - "&8 » &7w których wjedziesz!"
+  
+  # Cooldown w sekundach
+  cooldown: 60
+  
+  # Czas trwania jednorożca w sekundach
+  duration: 5
+  
+  # Czas ogłuszenia gracza w sekundach
+  stun_duration: 3
+  
+  # Prędkość konia (domyślna to 0.225, szybsza to np. 0.4)
+  horse_speed: 0.45
+  
+  # Ilość serc konia (1 serce = 2 HP)
+  horse_hearts: 4
+  
+  # Regiony gdzie jednorożec nie może niszczyć bloków (np. regiony PVP)
+  # Jednorożec nie zniknie, tylko nie będzie niszczył bloków
+  noDestroyRegions: []
+  configVersion: 2
+  regions:
+    # Puste allowedWorlds / allowedRegions = dozwolone wszędzie poza spawnem (jak dotąd)
+    # Przykład ograniczenia tylko do aren: allowedRegions: [pvp, arena]
+    allowedWorlds: []
+    allowedRegions: []
+    # false = jednorożec nie niszczy bloków (tylko ogłusza)
+    destroyBlocks: true
+  
+  messages:
+    success:
+      title: ""
+      subtitle: ""
+      chatMessage: ""
+    expired:
+      title: ""
+      subtitle: "&7Czas jednorożca &cminął&7!"
+      chatMessage: ""
+    dismounted:
+      title: ""
+      subtitle: ""
+      chatMessage: ""
+    killed:
+      title: ""
+      subtitle: ""
+      chatMessage: ""
+    stunned:
+      title: "&c&lOGŁUSZONY!"
+      subtitle: "&7Jednorożec Cię staranował!"
+      chatMessage: ""
+    stun_ended:
+      title: ""
+      subtitle: "&aOgłuszenie minęło!"
+      chatMessage: ""
+  sounds:
+    success:
+      enabled: true
+      sound: ENTITY_HORSE_BREATHE
+      volume: 1.0
+      pitch: 1.5
+    use:
+      enabled: true
+      sound: ITEM_GOAT_HORN_SOUND_0
+      volume: 1.0
+      pitch: 1.0
+
+# ===================== CUDOWNA LATARNIA =====================
+# === Konfiguracja przedmiotu 'Cudowna Latarnia' ===
+# Opis: Plik konfiguracyjny określa właściwości przedmiotu eventowego 'Cudowna Latarnia'.
+# Dostępne zmienne (placeholdery):
+#   {PLAYER}  - nazwa gracza używającego przedmiotu
+#   {TIME}    - pozostały czas działania (w sekundach)
+
+cudownalatarnia:
+  material: BEACON
+  name: '&d&lCudowna Latarnia'
+  cooldown: 120
+  lore:
+  - '&8 » &7Przedmiot z &fświątecznego wydarzenia 2025&7!'
+  - '&7'
+  - '&8 » &7Po postawieniu otrzymujesz:'
+  - '&8 » &dRegeneracje V &8(20s)'
+  - '&8 » &eAbsorbcje VI &8(10s)'
+  - '&8 » &cSiłę II &8(10s)'
+  - '&7'
+  - '&8 » &7Fontanna pozostanie przez &f30 sekund&7.'
+  - '&8 » &7Efekty działają w zasięgu &f30 kratek&7.'
+  - '&8 » &7Zniszczenie fontanny usuwa efekty.'
+  customModelData: 0
+  glow: true
+  enchantments: []
+  flags:
+  - HIDE_ENCHANTS
+  - HIDE_ATTRIBUTES
+  effect:
+    duration: 30
+    radius: 30
+  placement:
+    # Minimalna odległość (w blokach) od innej aktywnej Cudownej Latarni, aby móc postawić nową.
+    minDistance: 0
+  effects:
+  - type: REGENERATION
+    duration: 400
+    amplifier: 4
+  - type: ABSORPTION
+    duration: 200
+    amplifier: 5
+  - type: INCREASE_DAMAGE
+    duration: 200
+    amplifier: 1
+  messages:
+    placed:
+      title: ''
+      subtitle: '&5Cudowna Latarnia! Aktywowana na &d30 sekund&7!'
+    enter:
+      title: ''
+      subtitle: ''
+    exit:
+      title: ''
+      subtitle: ''
+    destroyed:
+      title: ''
+      subtitle: '&cFontanna została zniszczona!'
+    ended:
+      title: ''
+      subtitle: ''
+    overlap:
+      title: ''
+      subtitle: '&cW tym miejscu jest już aktywna &4latarnia&c!'
+      chatMessage: ''
+  sounds:
+    enabled: true
+    activation:
+      sound: ENTITY_ILLUSIONER_MIRROR_MOVE
+      volume: 1.0
+      pitch: 0.6
+    enter:
+      sound: BLOCK_BEACON_AMBIENT
+      volume: 0.8
+      pitch: 1.5
+    exit:
+      sound: BLOCK_BEACON_DEACTIVATE
+      volume: 0.8
+      pitch: 0.8
+    destroyed:
+      sound: ENTITY_GENERIC_EXPLODE
+      volume: 1.0
+      pitch: 1.5
+    ended:
+      sound: BLOCK_BEACON_DEACTIVATE
+      volume: 1.0
+      pitch: 1.0
+  # Zmieniony bossbar (kolor, styl i wygląd paska)
+  bossbar:
+    enabled: true
+    title: '&d✦ &5&lCudowna Latarnia &d✦ &8» &f{TIME}s'
+    color: PURPLE
+    style: SEGMENTED_12
+  particles:
+    enabled: true
+    dust_color_r: 255
+    dust_color_g: 150
+    dust_color_b: 200
+    dust_size: 1.5
+    ambient_dust_size: 0.8
